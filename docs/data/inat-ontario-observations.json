@@ -1,6 +1,6 @@
 {
   "source": "iNaturalist API",
-  "generatedAt": "2026-11-01T16:35:28.284158+00:00",
+  "generatedAt": "2026-12-02T07:34:12.879569+00:00",
   "query": {
     "place_id": "6883",
     "quality_grade": "research",
@@ -12,343 +12,343 @@
   "count": 20,
   "observations": [
     {
-      "id": 412206468,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:31:28-05:00",
-      "uri": "https://www.inaturalist.org/observations/412206468",
-      "placeGuess": "County Road 6, Douro-Dummer, ON, CA",
-      "latitude": 44.5166583333,
-      "longitude": -78.133325,
-      "photoUrl": "https://static.inaturalist.org/photos/758436242/medium.jpg",
+      "id": 418195788,
+      "observedOn": "2026-12-02",
+      "createdAt": "2026-12-02T00:03:03-05:00",
+      "uri": "https://www.inaturalist.org/observations/418195788",
+      "placeGuess": "Delmark Blvd, Markham, ON, CA",
+      "latitude": 43.8734166667,
+      "longitude": -79.2369916667,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770455297/medium.jpg",
       "taxon": {
-        "id": 68139,
-        "name": "Sympetrum vicinum",
-        "preferredCommonName": "Autumn Meadowhawk",
+        "id": 128932,
+        "name": "Chrysoperla plorabunda",
+        "preferredCommonName": "Weeping Green Lacewing",
         "rank": "species",
         "iconicTaxonName": "Insecta"
       }
     },
     {
-      "id": 412205476,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:26:21-05:00",
-      "uri": "https://www.inaturalist.org/observations/412205476",
-      "placeGuess": "New Tecumseth",
-      "latitude": 44.0801048279,
-      "longitude": -79.7965164185,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758433994/medium.jpg",
+      "id": 418195659,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-02T00:01:17-05:00",
+      "uri": "https://www.inaturalist.org/observations/418195659",
+      "placeGuess": "York, CA-ON, CA",
+      "latitude": 44.1382170188,
+      "longitude": -79.4967453845,
+      "photoUrl": "https://static.inaturalist.org/photos/770454916/medium.jpg",
       "taxon": {
-        "id": 48618,
-        "name": "Echinocystis lobata",
-        "preferredCommonName": "prickly cucumber",
-        "rank": "species",
-        "iconicTaxonName": "Plantae"
-      }
-    },
-    {
-      "id": 412204884,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:23:01-05:00",
-      "uri": "https://www.inaturalist.org/observations/412204884",
-      "placeGuess": "Bleams / Century Hill, Kitchener, ON N2E 3B5, Canada",
-      "latitude": 43.408695,
-      "longitude": -80.464425,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758435934/medium.jpg",
-      "taxon": {
-        "id": 56325,
-        "name": "Asarum canadense",
-        "preferredCommonName": "Canadian wild ginger",
-        "rank": "species",
-        "iconicTaxonName": "Plantae"
-      }
-    },
-    {
-      "id": 412201755,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:06:36-05:00",
-      "uri": "https://www.inaturalist.org/observations/412201755",
-      "placeGuess": "Algonquin Dr, South Huron, ON, CA",
-      "latitude": 43.290377298,
-      "longitude": -81.4834586612,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758426444/medium.jpg",
-      "taxon": {
-        "id": 51702,
-        "name": "Coccinella septempunctata",
-        "preferredCommonName": "Seven-spotted Lady Beetle",
-        "rank": "species",
-        "iconicTaxonName": "Insecta"
-      }
-    },
-    {
-      "id": 412205444,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:26:11-05:00",
-      "uri": "https://www.inaturalist.org/observations/412205444",
-      "placeGuess": "Sombra, ON N0P 2H0, Canada",
-      "latitude": 42.7545697029,
-      "longitude": -82.4626007304,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758433952/medium.jpg",
-      "taxon": {
-        "id": 4672,
-        "name": "Falco columbarius",
-        "preferredCommonName": "Merlin",
-        "rank": "species",
-        "iconicTaxonName": "Aves"
-      }
-    },
-    {
-      "id": 412200130,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T10:57:52-05:00",
-      "uri": "https://www.inaturalist.org/observations/412200130",
-      "placeGuess": "Peterborough, ON, CA",
-      "latitude": 44.2669630025,
-      "longitude": -78.3711488957,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758423042/medium.jpg",
-      "taxon": {
-        "id": 63062,
-        "name": "Actaea pachypoda",
-        "preferredCommonName": "white baneberry",
-        "rank": "species",
-        "iconicTaxonName": "Plantae"
-      }
-    },
-    {
-      "id": 412206279,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:30:47-05:00",
-      "uri": "https://www.inaturalist.org/observations/412206279",
-      "placeGuess": "Toronto, ON, CA",
-      "latitude": 43.7256033333,
-      "longitude": -79.6083,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758435929/medium.jpg",
-      "taxon": {
-        "id": 59747,
-        "name": "Larix decidua",
-        "preferredCommonName": "European larch",
-        "rank": "species",
-        "iconicTaxonName": "Plantae"
-      }
-    },
-    {
-      "id": 412195352,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T10:31:45-05:00",
-      "uri": "https://www.inaturalist.org/observations/412195352",
-      "placeGuess": "Oakville, ON L6M 0M6, Canada",
-      "latitude": 43.4184869997,
-      "longitude": -79.7793216997,
-      "photoUrl": "https://static.inaturalist.org/photos/758413067/medium.jpg",
-      "taxon": {
-        "id": 48549,
-        "name": "Vanessa virginiensis",
-        "preferredCommonName": "American Lady",
-        "rank": "species",
-        "iconicTaxonName": "Insecta"
-      }
-    },
-    {
-      "id": 412198987,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T10:51:49-05:00",
-      "uri": "https://www.inaturalist.org/observations/412198987",
-      "placeGuess": "115 Drakefield Rd, Markham, ON L3P 1G9, Canada",
-      "latitude": 43.8661215,
-      "longitude": -79.2756607,
-      "photoUrl": "https://static.inaturalist.org/photos/758420782/medium.jpg",
-      "taxon": {
-        "id": 53227,
-        "name": "Boisea trivittata",
-        "preferredCommonName": "Eastern Boxelder Bug",
-        "rank": "species",
-        "iconicTaxonName": "Insecta"
-      }
-    },
-    {
-      "id": 412201717,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:06:27-05:00",
-      "uri": "https://www.inaturalist.org/observations/412201717",
-      "placeGuess": "Evergreen Brick Works, 550 Bayview Ave, Toronto, ON M4W 3X8, Canada",
-      "latitude": 43.6843314,
-      "longitude": -79.3647127,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758426293/medium.jpg",
-      "taxon": {
-        "id": 9184,
-        "name": "Zonotrichia albicollis",
-        "preferredCommonName": "White-throated Sparrow",
-        "rank": "species",
-        "iconicTaxonName": "Aves"
-      }
-    },
-    {
-      "id": 412201424,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:05:01-05:00",
-      "uri": "https://www.inaturalist.org/observations/412201424",
-      "placeGuess": "Evergreen Brick Works, 550 Bayview Ave, Toronto, ON M4W 3X8, Canada",
-      "latitude": 43.6843314,
-      "longitude": -79.3647127,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758425647/medium.jpg",
-      "taxon": {
-        "id": 9184,
-        "name": "Zonotrichia albicollis",
-        "preferredCommonName": "White-throated Sparrow",
-        "rank": "species",
-        "iconicTaxonName": "Aves"
-      }
-    },
-    {
-      "id": 412201124,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:03:46-05:00",
-      "uri": "https://www.inaturalist.org/observations/412201124",
-      "placeGuess": "Evergreen Brick Works, 550 Bayview Ave, Toronto, ON M4W 3X8, Canada",
-      "latitude": 43.6843314,
-      "longitude": -79.3647127,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758425069/medium.jpg",
-      "taxon": {
-        "id": 9184,
-        "name": "Zonotrichia albicollis",
-        "preferredCommonName": "White-throated Sparrow",
-        "rank": "species",
-        "iconicTaxonName": "Aves"
-      }
-    },
-    {
-      "id": 412191705,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T10:10:51-05:00",
-      "uri": "https://www.inaturalist.org/observations/412191705",
-      "placeGuess": "8583+JC, Chatham-Kent, ON N0P 1X0, Canada",
-      "latitude": 42.3161527778,
-      "longitude": -81.8460527778,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758406979/medium.jpg",
-      "taxon": {
-        "id": 42223,
-        "name": "Odocoileus virginianus",
-        "preferredCommonName": "White-tailed Deer",
+        "id": 42051,
+        "name": "Canis latrans",
+        "preferredCommonName": "Coyote",
         "rank": "species",
         "iconicTaxonName": "Mammalia"
       }
     },
     {
-      "id": 412193101,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T10:18:34-05:00",
-      "uri": "https://www.inaturalist.org/observations/412193101",
-      "placeGuess": "Port Elgin, ON N0H 2C4, Canada",
-      "latitude": 44.43427422,
-      "longitude": -81.3827933371,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758408231/medium.jpg",
+      "id": 418189578,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T22:51:44-05:00",
+      "uri": "https://www.inaturalist.org/observations/418189578",
+      "placeGuess": "Strathcona Ave, Toronto, ON, CA",
+      "latitude": 43.6761633333,
+      "longitude": -79.3432166667,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770441512/medium.jpg",
       "taxon": {
-        "id": 62470,
-        "name": "Limax maximus",
-        "preferredCommonName": "Leopard Slug",
-        "rank": "species",
-        "iconicTaxonName": "Mollusca"
-      }
-    },
-    {
-      "id": 412201121,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:03:46-05:00",
-      "uri": "https://www.inaturalist.org/observations/412201121",
-      "placeGuess": "Evergreen Brick Works, 550 Bayview Ave, Toronto, ON M4W 3X8, Canada",
-      "latitude": 43.6843314,
-      "longitude": -79.3647127,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758424837/medium.jpg",
-      "taxon": {
-        "id": 145304,
-        "name": "Spinus pinus",
-        "preferredCommonName": "Pine Siskin",
-        "rank": "species",
-        "iconicTaxonName": "Aves"
-      }
-    },
-    {
-      "id": 412188216,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T09:52:43-05:00",
-      "uri": "https://www.inaturalist.org/observations/412188216",
-      "placeGuess": "Lambton Shores",
-      "latitude": 43.2669181824,
-      "longitude": -81.8120651245,
-      "photoUrl": "https://static.inaturalist.org/photos/758398925/medium.jpg",
-      "taxon": {
-        "id": 83799,
-        "name": "Mitchella repens",
-        "preferredCommonName": "partridgeberry",
-        "rank": "species",
-        "iconicTaxonName": "Plantae"
-      }
-    },
-    {
-      "id": 412206085,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T11:29:40-05:00",
-      "uri": "https://www.inaturalist.org/observations/412206085",
-      "placeGuess": "Concession Road Six, Uxbridge, ON, CA",
-      "latitude": 44.0237408166,
-      "longitude": -79.109537342,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758435455/medium.jpg",
-      "taxon": {
-        "id": 117059,
-        "name": "Plectrophenax nivalis",
-        "preferredCommonName": "Snow Bunting",
-        "rank": "species",
-        "iconicTaxonName": "Aves"
-      }
-    },
-    {
-      "id": 412199088,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T10:52:19-05:00",
-      "uri": "https://www.inaturalist.org/observations/412199088",
-      "placeGuess": "Evergreen Brick Works, 550 Bayview Ave, Toronto, ON M4W 3X8, Canada",
-      "latitude": 43.6843314,
-      "longitude": -79.3647127,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758420922/medium.jpg",
-      "taxon": {
-        "id": 145304,
-        "name": "Spinus pinus",
-        "preferredCommonName": "Pine Siskin",
-        "rank": "species",
-        "iconicTaxonName": "Aves"
-      }
-    },
-    {
-      "id": 412186880,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T09:44:42-05:00",
-      "uri": "https://www.inaturalist.org/observations/412186880",
-      "placeGuess": "New Tecumseth, ON L9R 0M4, Canada",
-      "latitude": 44.1587611111,
-      "longitude": -79.7934,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758395843/medium.jpg",
-      "taxon": {
-        "id": 3454,
-        "name": "Zenaida macroura",
-        "preferredCommonName": "Mourning Dove",
-        "rank": "species",
-        "iconicTaxonName": "Aves"
-      }
-    },
-    {
-      "id": 412186700,
-      "observedOn": "2026-11-01",
-      "createdAt": "2026-11-01T09:43:36-05:00",
-      "uri": "https://www.inaturalist.org/observations/412186700",
-      "placeGuess": "Barrie, ON L4N 6W4, Canada",
-      "latitude": 44.3535339199,
-      "longitude": -79.7040547058,
-      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758395450/medium.jpg",
-      "taxon": {
-        "id": 46017,
-        "name": "Sciurus carolinensis",
-        "preferredCommonName": "Eastern Gray Squirrel",
+        "id": 42652,
+        "name": "Didelphis virginiana",
+        "preferredCommonName": "Virginia Opossum",
         "rank": "species",
         "iconicTaxonName": "Mammalia"
+      }
+    },
+    {
+      "id": 418127937,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T14:56:49-05:00",
+      "uri": "https://www.inaturalist.org/observations/418127937",
+      "placeGuess": "Hyde Park, London, ON, Canada",
+      "latitude": 42.9986003881,
+      "longitude": -81.3492966856,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770315476/medium.jpg",
+      "taxon": {
+        "id": 485176,
+        "name": "Mareca americana",
+        "preferredCommonName": "American Wigeon",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418127655,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T14:55:11-05:00",
+      "uri": "https://www.inaturalist.org/observations/418127655",
+      "placeGuess": "Hyde Park, London, ON, Canada",
+      "latitude": 42.9979174289,
+      "longitude": -81.349826333,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770314830/medium.jpg",
+      "taxon": {
+        "id": 6933,
+        "name": "Anas acuta",
+        "preferredCommonName": "Northern Pintail",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418128209,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T14:58:44-05:00",
+      "uri": "https://www.inaturalist.org/observations/418128209",
+      "placeGuess": "West London, London, ON, Canada",
+      "latitude": 42.9797718669,
+      "longitude": -81.2652809791,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770316089/medium.jpg",
+      "taxon": {
+        "id": 6990,
+        "name": "Bucephala clangula",
+        "preferredCommonName": "Common Goldeneye",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418128376,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T14:59:43-05:00",
+      "uri": "https://www.inaturalist.org/observations/418128376",
+      "placeGuess": "West London, London, ON, Canada",
+      "latitude": 42.9761365601,
+      "longitude": -81.2845202508,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770316504/medium.jpg",
+      "taxon": {
+        "id": 7109,
+        "name": "Lophodytes cucullatus",
+        "preferredCommonName": "Hooded Merganser",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418173456,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T20:27:52-05:00",
+      "uri": "https://www.inaturalist.org/observations/418173456",
+      "placeGuess": "Mervin Line, Cavan Monaghan, ON, CA",
+      "latitude": 44.2434663542,
+      "longitude": -78.3396310298,
+      "photoUrl": "https://static.inaturalist.org/photos/770407132/medium.jpg",
+      "taxon": {
+        "id": 4956,
+        "name": "Ardea herodias",
+        "preferredCommonName": "Great Blue Heron",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418173435,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T20:27:32-05:00",
+      "uri": "https://www.inaturalist.org/observations/418173435",
+      "placeGuess": "Mervin Line, Cavan Monaghan, ON, CA",
+      "latitude": 44.2430655418,
+      "longitude": -78.3406492552,
+      "photoUrl": "https://static.inaturalist.org/photos/770407020/medium.jpg",
+      "taxon": {
+        "id": 18205,
+        "name": "Melanerpes carolinus",
+        "preferredCommonName": "Red-bellied Woodpecker",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418178616,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T21:09:42-05:00",
+      "uri": "https://www.inaturalist.org/observations/418178616",
+      "placeGuess": "Arden Rd, Central Frontenac, ON, CA",
+      "latitude": 44.6385283333,
+      "longitude": -76.9850216667,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770417964/medium.jpg",
+      "taxon": {
+        "id": 44026,
+        "name": "Erethizon dorsatum",
+        "preferredCommonName": "North American Porcupine",
+        "rank": "species",
+        "iconicTaxonName": "Mammalia"
+      }
+    },
+    {
+      "id": 418173410,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T20:27:15-05:00",
+      "uri": "https://www.inaturalist.org/observations/418173410",
+      "placeGuess": "Mervin Line, Cavan Monaghan, ON, CA",
+      "latitude": 44.2432339815,
+      "longitude": -78.3404377901,
+      "photoUrl": "https://static.inaturalist.org/photos/770406935/medium.jpg",
+      "taxon": {
+        "id": 7004,
+        "name": "Mergus merganser",
+        "preferredCommonName": "Common Merganser",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418157270,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T18:16:55-05:00",
+      "uri": "https://www.inaturalist.org/observations/418157270",
+      "placeGuess": "Ontario, CA",
+      "latitude": 43.4864836081,
+      "longitude": -80.3554557204,
+      "photoUrl": "https://static.inaturalist.org/photos/770374050/medium.jpg",
+      "taxon": {
+        "id": 66003,
+        "name": "Lithobates pipiens",
+        "preferredCommonName": "Northern Leopard Frog",
+        "rank": "species",
+        "iconicTaxonName": "Amphibia"
+      }
+    },
+    {
+      "id": 418146185,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T16:54:25-05:00",
+      "uri": "https://www.inaturalist.org/observations/418146185",
+      "placeGuess": "Chatham, ON N7L 4N9, Canada",
+      "latitude": 42.4137166667,
+      "longitude": -82.2178305556,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770351010/medium.jpg",
+      "taxon": {
+        "id": 41663,
+        "name": "Procyon lotor",
+        "preferredCommonName": "Common Raccoon",
+        "rank": "species",
+        "iconicTaxonName": "Mammalia"
+      }
+    },
+    {
+      "id": 418139154,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T16:09:26-05:00",
+      "uri": "https://www.inaturalist.org/observations/418139154",
+      "placeGuess": "Stanley St, Thessalon, ON, CA",
+      "latitude": 46.2601841687,
+      "longitude": -83.5645386224,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770338871/medium.jpg",
+      "taxon": {
+        "id": 9176,
+        "name": "Zonotrichia leucophrys",
+        "preferredCommonName": "White-crowned Sparrow",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418173379,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T20:26:55-05:00",
+      "uri": "https://www.inaturalist.org/observations/418173379",
+      "placeGuess": "Otonabee River, Cavan Monaghan, ON, CA",
+      "latitude": 44.2470953769,
+      "longitude": -78.3384439036,
+      "photoUrl": "https://static.inaturalist.org/photos/770406842/medium.jpg",
+      "taxon": {
+        "id": 468039,
+        "name": "Anas platyrhynchos platyrhynchos",
+        "preferredCommonName": "Northern Mallard",
+        "rank": "subspecies",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418173348,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T20:26:31-05:00",
+      "uri": "https://www.inaturalist.org/observations/418173348",
+      "placeGuess": "Otonabee River, Cavan Monaghan, ON, CA",
+      "latitude": 44.2464384619,
+      "longitude": -78.3383601841,
+      "photoUrl": "https://static.inaturalist.org/photos/770406727/medium.jpg",
+      "taxon": {
+        "id": 7004,
+        "name": "Mergus merganser",
+        "preferredCommonName": "Common Merganser",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418173300,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T20:26:12-05:00",
+      "uri": "https://www.inaturalist.org/observations/418173300",
+      "placeGuess": "Otonabee River, Cavan Monaghan, ON, CA",
+      "latitude": 44.24408456,
+      "longitude": -78.3375724651,
+      "photoUrl": "https://static.inaturalist.org/photos/770406627/medium.jpg",
+      "taxon": {
+        "id": 6990,
+        "name": "Bucephala clangula",
+        "preferredCommonName": "Common Goldeneye",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418173260,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T20:25:53-05:00",
+      "uri": "https://www.inaturalist.org/observations/418173260",
+      "placeGuess": "Fire Rte 970, Cavan Monaghan, ON, CA",
+      "latitude": 44.243562978,
+      "longitude": -78.3383045803,
+      "photoUrl": "https://static.inaturalist.org/photos/770406516/medium.jpg",
+      "taxon": {
+        "id": 12727,
+        "name": "Turdus migratorius",
+        "preferredCommonName": "American Robin",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418175414,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T20:43:08-05:00",
+      "uri": "https://www.inaturalist.org/observations/418175414",
+      "placeGuess": "Sudbury, ON, CA",
+      "latitude": 46.4794414312,
+      "longitude": -80.9862625743,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770410755/medium.jpg",
+      "taxon": {
+        "id": 4368,
+        "name": "Larus marinus",
+        "preferredCommonName": "Great Black-backed Gull",
+        "rank": "species",
+        "iconicTaxonName": "Aves"
+      }
+    },
+    {
+      "id": 418143235,
+      "observedOn": "2026-12-01",
+      "createdAt": "2026-12-01T16:35:52-05:00",
+      "uri": "https://www.inaturalist.org/observations/418143235",
+      "placeGuess": "Inner Cir, Mississauga, ON, CA",
+      "latitude": 43.5492966667,
+      "longitude": -79.6630783333,
+      "photoUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770345303/medium.jpg",
+      "taxon": {
+        "id": 452915,
+        "name": "Andrena integra",
+        "preferredCommonName": "Bare Dogwood Miner",
+        "rank": "species",
+        "iconicTaxonName": "Insecta"
       }
     }
   ]
